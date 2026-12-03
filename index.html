@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="해외에서 뜬 유행, 한국에 언제 올지 알려드려요." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/mascot/peng-basic.png" type="image/png" />
+    <title>퍼스트펭 | 유행 상륙 예보</title>
+    <script>
+      (() => {
+        let saved
+        try {
+          saved = JSON.parse(localStorage.getItem('firstpeng.view.v1'))
+        } catch {
+          // The default settings are available when browser storage is blocked.
+        }
+
+        const root = document.documentElement
+        const scale = [1, 1.15, 1.3].includes(saved?.fontScale) ? saved.fontScale : 1
+        const reduceMotion = typeof saved?.reduceMotion === 'boolean'
+          ? saved.reduceMotion
+          : window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+        root.style.setProperty('--font-scale', String(scale))
+        root.classList.toggle('hc', saved?.highContrast === true)
+        root.dataset.reduceMotion = String(reduceMotion)
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,415 @@
+.lab-page {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 1.5rem;
+  max-width: 51.5rem;
+  padding-block: 1.25rem 0.5rem;
+}
+
+.lab-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 6rem) minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75rem;
+  border: 1px solid var(--brand-tint);
+  border-radius: 1.25rem;
+  padding: 1.125rem;
+  background: var(--brand-tint);
+}
+
+.lab-hero img {
+  width: 100%;
+  height: auto;
+}
+
+.lab-hero-copy {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+}
+
+.lab-hero-badge,
+.lab-recruit-label,
+.lab-badge {
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 999px;
+  padding: 0.25rem 0.625rem;
+  font-size: calc(0.75rem * var(--font-scale));
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.lab-hero-badge {
+  background: var(--brand);
+  color: var(--paper);
+}
+
+.lab-hero h1 {
+  font-size: calc(1.375rem * var(--font-scale));
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+}
+
+.lab-hero-description {
+  grid-column: 1 / -1;
+  color: var(--text-2);
+  font-size: calc(0.9375rem * var(--font-scale));
+}
+
+.lab-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0.25rem;
+  border: 1px solid transparent;
+  border-radius: 0.875rem;
+  padding: 0.25rem;
+  background: var(--surface);
+}
+
+.lab-tabs button {
+  min-height: 44px;
+  border: 2px solid transparent;
+  border-radius: 0.625rem;
+  padding: 0.25rem;
+  color: var(--text-2);
+  font-size: calc(0.875rem * var(--font-scale));
+  line-height: 1.45;
+}
+
+.lab-tabs button:hover {
+  background: var(--paper);
+}
+
+.lab-tabs button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.lab-tab-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.lab-section {
+  display: grid;
+  gap: 0.625rem;
+}
+
+.lab-section h2,
+.lab-recruit h2 {
+  font-size: calc(1.125rem * var(--font-scale));
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.lab-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.375rem 0.625rem;
+}
+
+.lab-example {
+  border-radius: 0.375rem;
+  padding: 0.125rem 0.4375rem;
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: calc(0.75rem * var(--font-scale));
+  font-weight: 700;
+}
+
+.lab-meta,
+.lab-steps p {
+  color: var(--text-3);
+  font-size: calc(0.8125rem * var(--font-scale));
+}
+
+.lab-steps {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.lab-steps li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.625rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  background: var(--surface);
+}
+
+.lab-step-number {
+  min-width: 1rem;
+  color: var(--brand);
+  font-family: var(--font-num);
+  font-size: calc(1rem * var(--font-scale));
+  font-weight: 700;
+}
+
+.lab-steps h3,
+.lab-feedback h3 {
+  font-size: calc(0.9375rem * var(--font-scale));
+  font-weight: 750;
+}
+
+.lab-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.8125rem;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  padding: 1rem;
+  background: var(--paper);
+}
+
+.lab-report > div:first-child h3 {
+  font-size: calc(1rem * var(--font-scale));
+  font-weight: 750;
+}
+
+.lab-report > div:first-child p {
+  margin-block-start: 0.1875rem;
+}
+
+.lab-report-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.lab-report-metrics > div {
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  background: var(--surface);
+}
+
+.lab-report-metrics dt {
+  color: var(--text-3);
+  font-size: calc(0.75rem * var(--font-scale));
+}
+
+.lab-report-metrics dd {
+  margin-block-start: 0.1875rem;
+  font-family: var(--font-num);
+  font-size: calc(1.5rem * var(--font-scale));
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.lab-feedback ul {
+  margin-block-start: 0.25rem;
+  padding-inline-start: 1.125rem;
+  color: var(--text-2);
+  font-size: calc(0.875rem * var(--font-scale));
+  list-style: disc;
+}
+
+.lab-feedback li + li {
+  margin-block-start: 0.125rem;
+}
+
+.lab-report-badge {
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75rem;
+  border-top: 1px solid var(--line);
+  padding-block-start: 0.75rem;
+}
+
+.lab-report-badge img {
+  width: 100%;
+  height: auto;
+}
+
+.lab-badge {
+  margin-block-end: 0.3125rem;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+}
+
+.lab-price {
+  gap: 0.4375rem;
+  border: 1.5px solid var(--ink);
+}
+
+.lab-price h2 { font-weight: 700; }
+
+.lab-price-value {
+  font-size: calc(1.375rem * var(--font-scale));
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.lab-price-value span {
+  font-family: var(--font-num);
+}
+
+.lab-description {
+  color: var(--text-2);
+  font-size: calc(0.875rem * var(--font-scale));
+}
+
+.lab-demo-action {
+  margin-block-start: 0.4375rem;
+}
+
+.lab-action {
+  width: 100%;
+  min-width: 44px;
+  min-height: 3rem;
+  border: 1px solid var(--ink);
+  border-radius: 0.75rem;
+  padding: 0.625rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: calc(0.9375rem * var(--font-scale));
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.lab-action:hover {
+  border-color: var(--text-2);
+  background: var(--text-2);
+}
+
+.lab-toast {
+  position: fixed;
+  z-index: 70;
+  inset-inline: 1rem;
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  width: fit-content;
+  max-width: min(32rem, calc(100% - 2rem));
+  margin-inline: auto;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.875rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: calc(0.875rem * var(--font-scale));
+  pointer-events: none;
+}
+
+.lab-recruit {
+  gap: 0.5rem;
+}
+
+.lab-recruit-label {
+  background: var(--brand-tint);
+  color: var(--brand);
+}
+
+.lab-recruit-progress {
+  display: grid;
+  gap: 0.25rem;
+  margin-block-start: 0.375rem;
+}
+
+.lab-recruit-progress progress {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 0.5rem;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  appearance: none;
+  background: var(--line);
+}
+
+.lab-recruit-progress progress::-webkit-progress-bar {
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.lab-recruit-progress progress::-webkit-progress-value {
+  border-radius: 999px;
+  background: var(--brand);
+}
+
+.lab-recruit-progress progress::-moz-progress-bar {
+  border-radius: 999px;
+  background: var(--brand);
+}
+
+.lab-recruit-progress .lab-meta {
+  font-family: var(--font-num);
+  text-align: end;
+}
+
+html.hc .lab-page :is(.lab-hero, .lab-card, .lab-tabs, .lab-steps li, .lab-report-metrics > div, .lab-toast) {
+  border: 2px solid var(--ink);
+}
+
+html.hc .lab-recruit-progress progress {
+  outline: 1px solid var(--ink);
+  background: var(--paper);
+}
+
+html.hc .lab-recruit-progress progress::-webkit-progress-bar {
+  background: var(--paper);
+}
+
+@media (max-width: 22rem) {
+  .lab-hero,
+  .lab-card {
+    padding: 0.75rem;
+  }
+
+  .lab-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lab-hero img {
+    width: min(4.375rem, 100%);
+  }
+
+  .lab-report-metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lab-report-badge {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lab-report-badge img {
+    width: min(3.5rem, 100%);
+  }
+}
+
+@media (min-width: 48rem) {
+  .lab-page {
+    gap: 1.75rem;
+    padding-block-start: 1.75rem;
+  }
+
+  .lab-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 7rem);
+    grid-template-areas: "title mascot" "description mascot";
+    align-items: center;
+    padding: 1.5rem;
+  }
+
+  .lab-hero-copy { grid-area: title; }
+  .lab-hero img { grid-area: mascot; }
+  .lab-hero-description { grid-area: description; }
+
+  .lab-hero h1 {
+    font-size: calc(1.875rem * var(--font-scale));
+  }
+
+  .lab-tab-content { gap: 1.75rem; }
+
+  .lab-card { padding: 1.25rem; }
+}

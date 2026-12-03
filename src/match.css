@@ -1,0 +1,90 @@
+.match-panel {
+  min-width: 0;
+  margin-block-start: 0.75rem;
+  padding: clamp(0.75rem, 4vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--paper);
+}
+
+.match-panel[hidden] { display: none; }
+
+.match-panel > h2 {
+  margin-block-end: 0.875rem;
+  font-size: calc(1.125rem * var(--font-scale));
+  font-weight: 900;
+}
+
+.match-panel-content,
+.match-filters {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+}
+
+.match-options { min-inline-size: 0; }
+
+.match-options > legend {
+  margin-block-end: 0.5rem;
+  font-size: calc(0.875rem * var(--font-scale));
+  font-weight: 750;
+}
+
+.match-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+.match-chips > button {
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.3125rem 0.75rem;
+  border: 1px solid var(--chip-border);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: calc(0.875rem * var(--font-scale));
+  line-height: 1.3;
+}
+
+.match-chips > button:hover { border-color: var(--ink); }
+
+.match-chips > button[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.match-results {
+  min-width: 0;
+  padding: 0.875rem;
+  border: 1px solid var(--line);
+  border-radius: 0.875rem;
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: calc(0.875rem * var(--font-scale));
+}
+
+.match-results strong { color: var(--ink); }
+
+.match-results ol { margin-block-start: 0.375rem; }
+.match-results li + li { border-block-start: 1px solid var(--line); }
+
+.match-results a {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--ink);
+  font-weight: 750;
+}
+
+.match-results a:hover { text-decoration: underline; }
+
+html.hc :is(.match-panel, .match-chips > button, .match-results) { border-width: 2px; }
+html.hc .match-results li + li { border-block-start-width: 2px; }
+
+@media (min-width: 56rem) {
+  .match-panel-content { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .match-results { align-self: start; }
+}

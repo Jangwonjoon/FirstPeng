@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "rowCount": 4191,
+  "datasets": [
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "current-trends",
+      "fileName": "current_trends.csv",
+      "title": "현재 트렌드 후보",
+      "status": "관측 후보",
+      "source": "첨부 리서치 · 자료별 공개 출처",
+      "note": "해외 관측과 국내 활용 가설을 구분해요. 국내 신호 미수집은 미확산을 뜻하지 않아요.",
+      "titleKey": "name_ko",
+      "summaryKeys": [
+        "observed_market",
+        "signal_status",
+        "evidence_fact"
+      ],
+      "url": "/data/archive-v1/current-trends.json",
+      "rowCount": 32
+    },
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "historical-trends",
+      "fileName": "historical_trends.csv",
+      "title": "과거 트렌드 사례",
+      "status": "검증 단계 혼재",
+      "source": "첨부 리서치 · 과거 사례 출처표",
+      "note": "최초·급상승 날짜의 정밀도를 유지해요. 확산 결과는 잠정 라벨이며 행별 미확인 항목을 볼 수 있어요.",
+      "titleKey": "name_ko",
+      "summaryKeys": [
+        "origin_region",
+        "review_status",
+        "korea_outcome_code"
+      ],
+      "url": "/data/archive-v1/historical-trends.json",
+      "rowCount": 100
+    },
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "viral-cases",
+      "fileName": "viral_cases.csv",
+      "title": "바이럴 캠페인 사례",
+      "status": "공개 출처 보고",
+      "source": "첨부 리서치 · 브랜드·플랫폼·매체",
+      "note": "기업·플랫폼이 보고한 성과와 수상 이력을 보존해요. 비용과 유료 확산 여부는 확인된 경우에 표시해요.",
+      "titleKey": "title",
+      "summaryKeys": [
+        "brand",
+        "campaign_market",
+        "campaign_period",
+        "paid_status"
+      ],
+      "url": "/data/archive-v1/viral-cases.json",
+      "rowCount": 36
+    },
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "trend-keywords",
+      "fileName": "trend_keywords.csv",
+      "title": "시계열 검색어 후보",
+      "status": "수집 후보",
+      "source": "첨부 리서치 · 검색어 표",
+      "note": "검색어의 검증 상태와 지역 힌트를 보존해요. 행에는 해당 검색어의 실제 검색량이 포함되지 않아요.",
+      "titleKey": "keyword",
+      "summaryKeys": [
+        "language",
+        "geo_hint",
+        "validation_status"
+      ],
+      "url": "/data/archive-v1/trend-keywords.json",
+      "rowCount": 235
+    },
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "source-index",
+      "fileName": "sources.csv",
+      "title": "과거 사례 출처",
+      "status": "출처 연결",
+      "source": "첨부 리서치 · 기본 출처 표",
+      "note": "자료의 발행 정밀도, 확인 방법, 뒷받침하는 사실을 함께 표시해요.",
+      "titleKey": "publisher",
+      "summaryKeys": [
+        "publication_date",
+        "supported_fact"
+      ],
+      "url": "/data/archive-v1/source-index.json",
+      "rowCount": 144
+    },
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "extension-sources",
+      "fileName": "extension_sources.csv",
+      "title": "확장 리서치 출처",
+      "status": "출처 연결",
+      "source": "첨부 리서치 · 확장 출처 표",
+      "note": "같은 URL을 사용한 경우에도 연결된 후보와 뒷받침하는 사실을 행별로 유지해요.",
+      "titleKey": "publisher",
+      "summaryKeys": [
+        "publication_date",
+        "supported_fact"
+      ],
+      "url": "/data/archive-v1/extension-sources.json",
+      "rowCount": 86
+    },
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "research-timeseries",
+      "fileName": "trend_timeseries.csv",
+      "title": "수집된 연구 시계열",
+      "status": "출처별 관측",
+      "source": "첨부 리서치 · 발행자별 시계열",
+      "note": "공급자, 기간, 단위, 정규화와 원문 링크를 함께 표시해요. 다른 시계열의 수치는 합산하거나 직접 비교하지 않아요.",
+      "titleKey": "keyword_or_group",
+      "summaryKeys": [
+        "geo",
+        "period",
+        "value",
+        "unit"
+      ],
+      "url": "/data/archive-v1/research-timeseries.json",
+      "rowCount": 187
+    },
+    {
+      "category": "research",
+      "sourceDate": "2026-11-26",
+      "id": "collection-queue",
+      "fileName": "timeseries_collection_queue.csv",
+      "title": "시계열 수집 대기 목록",
+      "status": "미수집",
+      "source": "첨부 리서치 · 수집 요청 계획",
+      "note": "요청 링크와 희망 기간만 담은 계획이에요. 내보내기가 확인된 관측값은 수집된 연구 시계열에서 확인할 수 있어요.",
+      "titleKey": "keyword",
+      "summaryKeys": [
+        "geo",
+        "status",
+        "start_date",
+        "end_date"
+      ],
+      "url": "/data/archive-v1/collection-queue.json",
+      "rowCount": 299
+    },
+    {
+      "id": "trending-now-kr",
+      "fileName": "trending_KR_1d_20261126-2227.csv",
+      "category": "trending-now",
+      "title": "한국 · 24시간 인기 검색어",
+      "market": "KR",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:27",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-kr.json",
+      "rowCount": 196
+    },
+    {
+      "id": "trending-now-us",
+      "fileName": "trending_US_1d_20261126-2227.csv",
+      "category": "trending-now",
+      "title": "미국 · 24시간 인기 검색어",
+      "market": "US",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:27",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-us.json",
+      "rowCount": 531
+    },
+    {
+      "id": "trending-now-jp",
+      "fileName": "trending_JP_1d_20261126-2227.csv",
+      "category": "trending-now",
+      "title": "일본 · 24시간 인기 검색어",
+      "market": "JP",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:27",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-jp.json",
+      "rowCount": 435
+    },
+    {
+      "id": "trending-now-tw",
+      "fileName": "trending_TW_1d_20261126-2229.csv",
+      "category": "trending-now",
+      "title": "대만 · 24시간 인기 검색어",
+      "market": "TW",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:29",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-tw.json",
+      "rowCount": 199
+    },
+    {
+      "id": "trending-now-au",
+      "fileName": "trending_AU_1d_20261126-2228.csv",
+      "category": "trending-now",
+      "title": "호주 · 24시간 인기 검색어",
+      "market": "AU",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:28",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-au.json",
+      "rowCount": 187
+    },
+    {
+      "id": "trending-now-th",
+      "fileName": "trending_TH_1d_20261126-2228.csv",
+      "category": "trending-now",
+      "title": "태국 · 24시간 인기 검색어",
+      "market": "TH",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:28",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-th.json",
+      "rowCount": 88
+    },
+    {
+      "id": "trending-now-id",
+      "fileName": "trending_ID_1d_20261126-2228.csv",
+      "category": "trending-now",
+      "title": "인도네시아 · 24시간 인기 검색어",
+      "market": "ID",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:28",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-id.json",
+      "rowCount": 228
+    },
+    {
+      "id": "trending-now-de",
+      "fileName": "trending_DE_1d_20261126-2228.csv",
+      "category": "trending-now",
+      "title": "독일 · 24시간 인기 검색어",
+      "market": "DE",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:28",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-de.json",
+      "rowCount": 390
+    },
+    {
+      "id": "trending-now-gb",
+      "fileName": "trending_GB_1d_20261126-2228.csv",
+      "category": "trending-now",
+      "title": "영국 · 24시간 인기 검색어",
+      "market": "GB",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:28",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-gb.json",
+      "rowCount": 300
+    },
+    {
+      "id": "trending-now-fr",
+      "fileName": "trending_FR_1d_20261126-2228.csv",
+      "category": "trending-now",
+      "title": "프랑스 · 24시간 인기 검색어",
+      "market": "FR",
+      "status": "과거 스냅샷",
+      "source": "Google Trends Trending Now",
+      "sourceDate": "2026-11-26 22:28",
+      "note": "첨부 당시 최근 24시간의 검색어예요. ‘+’가 있는 검색량은 원본에 표시된 하한값이에요.",
+      "titleKey": "트렌드",
+      "summaryKeys": [
+        "검색량",
+        "시작일",
+        "종료"
+      ],
+      "url": "/data/archive-v1/trending-now-fr.json",
+      "rowCount": 358
+    },
+    {
+      "id": "explore-no-bake-us",
+      "fileName": "노베이크 디저트_미국.csv",
+      "category": "explore",
+      "title": "미국 · 노베이크 디저트",
+      "market": "US",
+      "status": "기간별 관측",
+      "source": "Google Trends Explore",
+      "sourceDate": "2026-10-17 ~ 2026-11-25",
+      "note": "검색어·시장·기간별로 정규화한 0~100 상대 지수예요. 각 파일의 지수는 독립 기준이에요.",
+      "titleKey": "일",
+      "summaryKeys": [
+        "no bake dessert: (미국)"
+      ],
+      "url": "/data/archive-v1/explore-no-bake-us.json",
+      "rowCount": 40
+    },
+    {
+      "id": "explore-nooven-kr",
+      "fileName": "노오븐_한국.csv",
+      "category": "explore",
+      "title": "한국 · 노오븐",
+      "market": "KR",
+      "status": "기간별 관측",
+      "source": "Google Trends Explore",
+      "sourceDate": "2026-10-17 ~ 2026-11-25",
+      "note": "검색어·시장·기간별로 정규화한 0~100 상대 지수예요. 각 파일의 지수는 독립 기준이에요.",
+      "titleKey": "일",
+      "summaryKeys": [
+        "노오븐: (대한민국)"
+      ],
+      "url": "/data/archive-v1/explore-nooven-kr.json",
+      "rowCount": 40
+    },
+    {
+      "id": "explore-star-patch-jp",
+      "fileName": "별 모양 트러블 패치_일본.csv",
+      "category": "explore",
+      "title": "일본 · 별 모양 트러블 패치",
+      "market": "JP",
+      "status": "기간별 관측",
+      "source": "Google Trends Explore",
+      "sourceDate": "2026-10-17 ~ 2026-11-25",
+      "note": "검색어·시장·기간별로 정규화한 0~100 상대 지수예요. 각 파일의 지수는 독립 기준이에요.",
+      "titleKey": "일",
+      "summaryKeys": [
+        "星型ニキビパッチ: (일본)"
+      ],
+      "url": "/data/archive-v1/explore-star-patch-jp.json",
+      "rowCount": 40
+    },
+    {
+      "id": "explore-star-patch-kr",
+      "fileName": "별 모양 트러블 패치_한국.csv",
+      "category": "explore",
+      "title": "한국 · 별 모양 트러블 패치",
+      "market": "KR",
+      "status": "기간별 관측",
+      "source": "Google Trends Explore",
+      "sourceDate": "2026-10-17 ~ 2026-11-25",
+      "note": "검색어·시장·기간별로 정규화한 0~100 상대 지수예요. 각 파일의 지수는 독립 기준이에요.",
+      "titleKey": "일",
+      "summaryKeys": [
+        "별 모양 트러블 패치: (대한민국)"
+      ],
+      "url": "/data/archive-v1/explore-star-patch-kr.json",
+      "rowCount": 40
+    }
+  ]
+}

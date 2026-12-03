@@ -1,0 +1,195 @@
+.research-archive {
+  min-width: 0;
+  margin-block: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--paper);
+}
+
+.archive-trigger,
+.archive-row summary {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.625rem;
+  text-align: start;
+}
+
+.archive-trigger {
+  padding: 0.875rem clamp(0.75rem, 4vw, 1.25rem);
+  border-radius: inherit;
+  font-size: calc(1rem * var(--font-scale));
+  font-weight: 850;
+}
+
+.archive-trigger svg,
+.archive-row summary svg { flex: none; }
+
+.archive-trigger[aria-expanded='true'] svg,
+.archive-row[open] > summary svg { transform: rotate(180deg); }
+
+.archive-browser {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+  padding: 0 clamp(0.75rem, 4vw, 1.25rem) 1.25rem;
+  font-size: calc(0.875rem * var(--font-scale));
+}
+
+.archive-browser a,
+.archive-fields input,
+.archive-fields select,
+.archive-pages button,
+.archive-load-failure button,
+.archive-row dd button {
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+}
+
+.archive-browser a,
+.archive-row dd button {
+  display: inline-flex;
+  align-items: center;
+  color: var(--brand);
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.archive-overview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1rem;
+  color: var(--text-2);
+}
+
+.archive-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+}
+
+.archive-fields label {
+  display: grid;
+  min-width: 0;
+  gap: 0.375rem;
+  font-weight: 750;
+}
+
+.archive-fields input,
+.archive-fields select {
+  width: 100%;
+  padding: 0.375rem 0.625rem;
+  border: 1px solid var(--chip-border);
+  border-radius: 0.625rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.archive-metadata {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  color: var(--text-2);
+}
+
+.archive-metadata strong { color: var(--ink); }
+.archive-metadata a { justify-self: start; }
+
+.archive-records {
+  display: grid;
+  min-width: 0;
+  gap: 0.625rem;
+}
+
+.archive-records h3 { font-weight: 850; }
+
+.archive-records > ul {
+  display: grid;
+  min-width: 0;
+  gap: 0.375rem;
+}
+
+.archive-row {
+  border: 1px solid var(--line);
+  border-radius: 0.625rem;
+}
+
+.archive-row summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.5rem 0.625rem;
+  border-radius: inherit;
+}
+
+.archive-row summary::-webkit-details-marker { display: none; }
+.archive-row summary > span { display: grid; min-width: 0; }
+
+.archive-row summary > span > span {
+  color: var(--text-2);
+  font-size: calc(0.8125rem * var(--font-scale));
+}
+
+.archive-row dl {
+  border-top: 1px solid var(--line);
+  padding: 0 0.625rem;
+}
+
+.archive-row dl div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.125rem 0.625rem;
+  padding-block: 0.375rem;
+}
+
+.archive-row dl div + div { border-top: 1px solid var(--line-soft); }
+.archive-row dt { color: var(--text-2); font-weight: 750; }
+.archive-row dd { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.archive-row dd :is(a, button) { justify-self: start; }
+.archive-missing { color: var(--text-3); }
+
+.archive-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.375rem;
+  margin-block-start: 0.25rem;
+}
+
+.archive-pages button,
+.archive-load-failure button {
+  padding-inline: 0.5rem;
+  border: 1px solid var(--chip-border);
+  border-radius: 0.625rem;
+  background: var(--paper);
+  font-weight: 750;
+}
+
+.archive-pages button:disabled { color: var(--text-3); }
+.archive-pages button:not(:disabled):hover { background: var(--surface); }
+
+.archive-progress,
+.archive-load-failure { color: var(--text-2); }
+
+.research-archive > div > :is(.archive-progress, .archive-load-failure) { padding: 0 0.75rem 0.875rem; }
+.archive-load-failure button { margin-block-start: 0.375rem; }
+
+.hc :is(.research-archive, .archive-row, .archive-metadata, .archive-fields input, .archive-fields select, .archive-pages button) {
+  border-width: 2px;
+}
+
+@media (min-width: 42rem) {
+  .archive-fields { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .archive-row dl div { grid-template-columns: minmax(7rem, 0.3fr) minmax(0, 1fr); }
+}
